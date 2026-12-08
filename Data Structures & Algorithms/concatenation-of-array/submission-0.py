@@ -5,3 +5,4 @@ class Solution:
             for num in nums:
                 ans.append(num)
         return ans
+        
